@@ -20,6 +20,7 @@ COPY --from=build /opt/server /opt/server
 CMD [ "server.js" ]
 ENTRYPOINT [ "node" ]
 
+#old one
 # FROM node:20
 # WORKDIR /opt/server
 # EXPOSE 8080
