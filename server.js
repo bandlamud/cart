@@ -1,5 +1,6 @@
 const instana = require('@instana/collector');
 // init tracing
+// init 
 // MUST be done before loading anything else!
 instana({
     tracing: {
